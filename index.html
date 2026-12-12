@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flag Rock Trading</title>
-<meta name="description" content="Flag Rock Trading">
+<meta name="description" content="Flag Rock Trading is a proprietary trading firm that provides liquidity in regulated prediction markets.">
 <meta property="og:title" content="Flag Rock Trading">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://flagrocktrading.com/">
@@ -23,7 +23,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     text-align: center;
     padding: 2rem 1.5rem;
   }
@@ -45,6 +45,16 @@
   }
   .rule { width: 3rem; height: 2px; background: rgba(255,255,255,0.5); margin: 1.25rem auto; }
   p { font-weight: 300; font-size: 1.05rem; line-height: 1.6; opacity: 0.85; margin: 0; }
+  .tagline { font-size: 1.15rem; opacity: 0.95; }
+  section { text-align: left; margin-top: 2.75rem; }
+  h2 {
+    font-weight: 400; font-size: 0.95rem; letter-spacing: 0.25em;
+    text-transform: uppercase; margin: 0 0 0.9rem; opacity: 0.9;
+  }
+  section p + p { margin-top: 0.9rem; }
+  ul { margin: 0.9rem 0 0; padding-left: 1.2rem; font-weight: 300; line-height: 1.6; opacity: 0.85; }
+  li + li { margin-top: 0.4rem; }
+  a { color: #FFFFFF; }
   footer { margin-top: 3rem; font-size: 0.8rem; opacity: 0.55; letter-spacing: 0.05em; }
 </style>
 </head>
@@ -53,7 +63,27 @@
   <img src="assets/flagrock.jpg" alt="A boulder in the sea painted with the American flag">
   <h1>Flag Rock Trading</h1>
   <div class="rule"></div>
-  <p>Coming soon.</p>
+  <p class="tagline">Flag Rock Trading is a proprietary trading firm that provides liquidity in regulated prediction markets.</p>
+
+  <section>
+    <h2>About</h2>
+    <p>We trade our own capital. We build quantitative models that estimate the fair value of event contracts, and we use them to quote prices that traders can buy from and sell to at any time.</p>
+    <p>We're based in Plymouth, MA. Flag Rock Trading is a sister company of <a href="https://flagrockequity.com/">Flag Rock Equity</a>.</p>
+  </section>
+
+  <section>
+    <h2>What We Do</h2>
+    <ul>
+      <li><strong>Market making.</strong> We post two-sided quotes in event contracts, so other traders can enter and exit positions at fair prices.</li>
+      <li><strong>Forecasting.</strong> We build data-driven models for economic releases, commodities, weather, politics, sports and more.</li>
+      <li><strong>Automated trading.</strong> Our systems run around the clock, with strict risk limits on every market we trade.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>We look forward to hearing from you. Email: nick[at]flagrocktrading.com</p>
+  </section>
 </main>
 <footer>&copy; <span id="y">2026</span> Flag Rock Trading</footer>
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
