@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flag Rock Trading</title>
+<meta name="description" content="Flag Rock Trading">
+<meta property="og:title" content="Flag Rock Trading">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flagrocktrading.com/">
+<meta property="og:image" content="https://flagrocktrading.com/assets/share.jpg">
+<link rel="icon" href="assets/flagrock.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font-family: 'Lato', sans-serif;
+    background: #1A3E5E;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem 1.5rem;
+  }
+  main { max-width: 32rem; width: 100%; }
+  img {
+    width: 100%;
+    max-width: 22rem;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.35);
+  }
+  h1 {
+    font-weight: 300;
+    font-size: clamp(2rem, 6vw, 3rem);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin: 2.25rem 0 0.5rem;
+  }
+  .rule { width: 3rem; height: 2px; background: rgba(255,255,255,0.5); margin: 1.25rem auto; }
+  p { font-weight: 300; font-size: 1.05rem; line-height: 1.6; opacity: 0.85; margin: 0; }
+  footer { margin-top: 3rem; font-size: 0.8rem; opacity: 0.55; letter-spacing: 0.05em; }
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/flagrock.jpg" alt="A boulder in the sea painted with the American flag">
+  <h1>Flag Rock Trading</h1>
+  <div class="rule"></div>
+  <p>Coming soon.</p>
+</main>
+<footer>&copy; <span id="y">2026</span> Flag Rock Trading</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
